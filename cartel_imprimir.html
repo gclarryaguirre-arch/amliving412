@@ -1,20 +1,24 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cartel Imprimible QR - Apartaestudio AM Living 412</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
+
   <style>
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
+
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
       background: #e2e8f0;
@@ -24,12 +28,14 @@
       min-height: 100vh;
       padding: 20px;
     }
+
     .print-sheet {
       width: 210mm;
-      min-height: 297mm; /* Formato A4 / Carta */
+      min-height: 297mm;
+      /* Formato A4 / Carta */
       background: #ffffff;
       padding: 16mm 18mm;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -38,7 +44,7 @@
       text-align: center;
       position: relative;
     }
-    
+
     .header-tag {
       background: #102a43;
       color: #d4af37;
@@ -51,6 +57,7 @@
       text-transform: uppercase;
       margin-bottom: 8px;
     }
+
     h1 {
       font-family: 'Outfit', sans-serif;
       font-size: 32px;
@@ -59,18 +66,20 @@
       line-height: 1.15;
       margin-bottom: 4px;
     }
+
     .sub-address {
       font-size: 16px;
       color: #475569;
       font-weight: 600;
     }
-    
+
     .badges-row {
       display: flex;
       justify-content: center;
       gap: 12px;
       margin: 12px 0;
     }
+
     .badge-item {
       background: #f1f5f9;
       padding: 6px 14px;
@@ -80,7 +89,7 @@
       color: #1e293b;
       border: 1px solid #cbd5e1;
     }
-    
+
     /* QR Showcase Box */
     .qr-showcase {
       background: linear-gradient(135deg, #0b1329 0%, #152238 100%);
@@ -90,17 +99,20 @@
       margin: 10px 0;
       border: 2px solid #d4af37;
     }
+
     .qr-showcase h2 {
       font-family: 'Outfit', sans-serif;
       font-size: 22px;
       color: #ffffff;
       margin-bottom: 4px;
     }
+
     .qr-showcase p {
       font-size: 13px;
       color: #94a3b8;
       margin-bottom: 12px;
     }
+
     .qr-img-wrapper {
       width: 190px;
       height: 190px;
@@ -108,13 +120,15 @@
       padding: 10px;
       border-radius: 12px;
       margin: 0 auto;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
     }
+
     .qr-img-wrapper img {
       width: 100%;
       height: 100%;
       object-fit: contain;
     }
+
     .qr-url-text {
       margin-top: 10px;
       font-size: 13px;
@@ -122,7 +136,7 @@
       color: #d4af37;
       letter-spacing: 0.5px;
     }
-    
+
     /* Pricing Banner */
     .pricing-strip {
       display: grid;
@@ -130,19 +144,23 @@
       gap: 14px;
       margin: 12px 0;
     }
+
     .price-box {
       padding: 12px;
       border-radius: 10px;
       border: 2px solid;
     }
+
     .price-box.rent {
       background: #ecfdf5;
       border-color: #10b981;
     }
+
     .price-box.sale {
       background: #fefce8;
       border-color: #d4af37;
     }
+
     .price-box span {
       display: block;
       font-size: 12px;
@@ -150,6 +168,7 @@
       text-transform: uppercase;
       color: #475569;
     }
+
     .price-box strong {
       font-family: 'Outfit', sans-serif;
       font-size: 24px;
@@ -157,9 +176,20 @@
       display: block;
       margin: 2px 0;
     }
-    .price-box.rent strong { color: #065f46; }
-    .price-box.sale strong { color: #854d0e; }
-    .price-box small { font-size: 11px; color: #64748b; font-weight: 600; }
+
+    .price-box.rent strong {
+      color: #065f46;
+    }
+
+    .price-box.sale strong {
+      color: #854d0e;
+    }
+
+    .price-box small {
+      font-size: 11px;
+      color: #64748b;
+      font-weight: 600;
+    }
 
     /* Features Grid */
     .features-list {
@@ -171,6 +201,7 @@
       font-weight: 600;
       color: #1e293b;
     }
+
     .feat-tag {
       background: #f8fafc;
       padding: 6px 8px;
@@ -181,7 +212,10 @@
       justify-content: center;
       gap: 6px;
     }
-    .feat-tag i { color: #2563eb; }
+
+    .feat-tag i {
+      color: #2563eb;
+    }
 
     /* Contact Footer */
     .contact-footer {
@@ -193,18 +227,22 @@
       justify-content: space-between;
       align-items: center;
     }
+
     .contact-footer .left-text {
       text-align: left;
     }
+
     .contact-footer .left-text strong {
       display: block;
       font-size: 14px;
       color: #d4af37;
     }
+
     .contact-footer .left-text p {
       font-size: 12px;
       color: #cbd5e1;
     }
+
     .contact-footer .phone-btn {
       background: #25d366;
       color: #ffffff;
@@ -223,6 +261,7 @@
         background: #ffffff;
         padding: 0;
       }
+
       .print-sheet {
         box-shadow: none;
         width: 100%;
@@ -230,6 +269,7 @@
         border: 4px solid #102a43;
         padding: 10mm 12mm;
       }
+
       .no-print {
         display: none;
       }
@@ -245,7 +285,7 @@
       border-radius: 8px;
       font-size: 16px;
       font-weight: 700;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
       cursor: pointer;
       border: none;
       display: flex;
@@ -253,11 +293,13 @@
       gap: 8px;
       z-index: 1000;
     }
+
     .no-print-btn:hover {
       background: #1d4ed8;
     }
   </style>
 </head>
+
 <body>
 
   <button class="no-print-btn no-print" onclick="window.print()">
@@ -268,7 +310,8 @@
     <div>
       <div class="header-tag"><i class="fa-solid fa-sparkles"></i> Disponible Ahora</div>
       <h1>APARTAESTUDIO MODERNO</h1>
-      <p class="sub-address"><i class="fa-solid fa-location-dot"></i> Carrera 31 No. 25B-30 · Gran América, Teusaquillo</p>
+      <p class="sub-address"><i class="fa-solid fa-location-dot"></i> Carrera 31 No. 25B-30 · Gran América, Teusaquillo
+      </p>
 
       <div class="badges-row">
         <div class="badge-item"><i class="fa-solid fa-ruler-combined"></i> 25.40 m²</div>
@@ -282,7 +325,7 @@
     <div class="qr-showcase">
       <h2><i class="fa-solid fa-camera"></i> Escanea con tu Celular</h2>
       <p>Mira la galería de fotos en HD, video tour virtual y requisitos en línea</p>
-      
+
       <div class="qr-img-wrapper">
         <img src="qr_apartamento.png" alt="Código QR Apartaestudio Gran América">
       </div>
@@ -295,9 +338,9 @@
     <!-- Price Section -->
     <div class="pricing-strip">
       <div class="price-box rent">
-        <span>Opción Arriendo Amoblado</span>
-        <strong>$1.800.000</strong>
-        <small>COP/mes · Completamente Amoblado</small>
+        <span>Opción Arriendo</span>
+        <strong>$1.490.000</strong>
+        <small>COP/mes + $360.000 admon + $200.000 amoblamiento</small>
       </div>
       <div class="price-box sale">
         <span>Opción Venta</span>
@@ -329,4 +372,5 @@
   </div>
 
 </body>
+
 </html>
